@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Game</title>
+  <style>
+    body { font-family: Arial; display: flex; justify-content: center; margin-top: 50px; }
+    .quiz-container {
+      width: 400px; background: #f9f9f9; padding: 20px;
+      border-radius: 10px; box-shadow: 0 0 10px gray;
+    }
+    .option {
+      background: #fff; padding: 10px; margin: 5px 0;
+      border-radius: 5px; cursor: pointer; box-shadow: 0 0 3px #ccc;
+    }
+    .correct { background: #4CAF50; color: white; }
+    .wrong { background: #f44336; color: white; }
+    #nextBtn { display: none; margin-top: 15px; padding: 10px; }
+  </style>
+</head>
+<body>
+  <div class="quiz-container" id="quiz-container">
+    <h2 id="question">Question will appear here</h2>
+    <div id="options"></div>
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

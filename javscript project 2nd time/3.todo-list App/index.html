@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List App</title>
+  <style>
+    body { font-family: Arial; display: flex; justify-content: center; margin-top: 50px; }
+    .todo-container {
+      width: 300px; background: #f9f9f9; padding: 20px;
+      border-radius: 10px; box-shadow: 0 0 10px gray;
+    }
+    input, button { padding: 10px; font-size: 16px; }
+    input { width: 70%; }
+    button { margin-left: 5px; cursor: pointer; }
+    ul { list-style: none; padding: 0; margin-top: 20px; }
+    li {
+      background: #fff; margin: 5px 0; padding: 10px;
+      display: flex; justify-content: space-between;
+      border-radius: 5px; box-shadow: 0 0 3px #ccc;
+    }
+    .completed { text-decoration: line-through; color: gray; }
+  </style>
+</head>
+<body>
+  <div class="todo-container">
+    <h2>📌 To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
